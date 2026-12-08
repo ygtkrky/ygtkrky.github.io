@@ -1,35 +1,26 @@
 ---
-title: Markdown Mystery Tour
-publishDate: 2020-03-02 00:00:00
+title: Documentary Short Film
+publishDate: 2024-02-10 00:00:00
 img: /assets/stock-1.jpg
-img_alt: Iridescent ripples of a bright blue and pink liquid
+img_alt: Behind the scenes of documentary filming with natural lighting
 description: |
-  We designed a whodunnit-style game to introduce Markdown formatting. Suspense — suspicion — syntax!
+  15-minute documentary about traditional craftsmen in Anatolia.
+  Selected for Istanbul Film Festival 2024.
 tags:
-  - Design
-  - Dev
-  - User Testing
+  - Filmmaker
+  - Documentary
+  - Storytelling
 ---
 
-## Level-two heading
+A 15-minute documentary short film exploring the lives of traditional craftsmen in rural Anatolia. The film follows three master artisans — a carpet weaver, a coppersmith, and a potter — as they navigate the challenges of preserving their heritage in a rapidly modernizing world.
 
-> Tell me and I forget. Teach me and I remember. Involve me and I learn.
+Production highlights:
+- 3 weeks of on-location filming across 4 provinces
+- Intimate interview sessions in native dialects
+- Natural light cinematography
+- Original score composed for the film
+- Color graded for theatrical release
 
-Lorem ipsum dolor sit amet, <a href="https://astro.build/">Astro</a> makes people happy. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Proin nibh nisl condimentum id venenatis a condimentum vitae. Dapibus ultrices in iaculis nunc. Arcu odio ut sem nulla pharetra diam sit amet. Diam quis enim lobortis scelerisque fermentum dui faucibus in ornare.
+The film was selected for the Istanbul Film Festival 2024 (National Competition) and won "Best Cinematography" at the Anatolian Documentary Awards. Currently in talks for streaming platform distribution.
 
-Arcu dui vivamus arcu felis bibendum ut tristique et egestas. Eget gravida cum sociis natoque penatibus. Cras fermentum odio eu feugiat pretium nibh. Proin nibh nisl condimentum id venenatis. Porta nibh venenatis cras sed felis eget velit. Id diam vel quam elementum pulvinar etiam non.
-
-### Level-three heading
-
-Ultrices tincidunt arcu non sodales neque sodales ut. Sed enim ut sem viverra aliquet eget sit amet. Lacus luctus accumsan tortor posuere ac ut consequat semper viverra. Viverra accumsan in nisl nisi scelerisque eu ultrices. In massa tempor nec feugiat nisl pretium fusce.
-
-### Level-three heading
-
-Sed pulvinar porttitor mi in ultricies. Etiam non dolor gravida eros pulvinar pellentesque et dictum ex. Proin eu ornare ligula, sed condimentum dui. Vivamus tincidunt tellus mi, sed semper ipsum pharetra a. Suspendisse sollicitudin at sapien nec volutpat. Etiam justo urna, laoreet ac lacus sed, ultricies facilisis dolor. Integer posuere, metus vel viverra gravida, risus elit ornare magna, id feugiat erat risus ullamcorper libero. Proin vitae diam auctor, laoreet lorem vitae, varius tellus.
-
-Aenean pretium purus augue, ut bibendum erat convallis quis. Cras condimentum quis velit ac mollis. Suspendisse non purus fringilla, venenatis nisl porta, finibus odio. Curabitur aliquet metus faucibus libero interdum euismod. Morbi sed magna nisl. Morbi odio nibh, facilisis vel sapien eu, tempus tincidunt erat. Nullam erat velit, sagittis at purus quis, tristique scelerisque tortor. Pellentesque lacinia tortor id est aliquam viverra. Vestibulum et diam ac ipsum mollis fringilla.
-
-#### Level-four heading
-
-- We noted this
-- And also this other point
+Shot on Sony FX3 and A7S III with vintage lenses for character. Audio recorded with Zoom F6 and DPA lavaliers. Edited in Premiere Pro, colored in DaVinci Resolve.

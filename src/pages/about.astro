@@ -4,55 +4,58 @@ import Hero from '../components/Hero.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="About | Jeanine White" description="About Jeanine White Lorem Ipsum">
+<BaseLayout title="About | Yiğit Karakaya" description="About Yiğit Karakaya - Professional Photographer, Videographer & Filmmaker based in Ankara, Turkey">
 	<div class="stack gap-20">
 		<main class="wrapper about">
 			<Hero
-				title="About"
-				tagline="Thanks for stopping by. Read below to learn more about myself and my background."
+				title="About Me"
+				tagline="Professional photographer, videographer and filmmaker based in Ankara, Turkey. With over 8 years of experience capturing life's most precious moments."
 			>
 				<img
 					width="1553"
 					height="873"
 					src="/assets/at-work.jpg"
-					alt="Jeanine White at work with a colleague"
+					alt="Yiğit Karakaya on a film set with camera equipment"
 				/>
 			</Hero>
 
 			<section>
-				<h2 class="section-title">Background</h2>
+				<h2 class="section-title">My Story</h2>
 				<div class="content">
 					<p>
-						Lorem ipsum dolor sit amet, <a href="https://astro.build/">Astro</a> makes people happy.
-						Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Proin nibh nisl
-						condimentum id venenatis a condimentum vitae. Dapibus ultrices in iaculis nunc. Arcu
-						odio ut sem nulla pharetra diam sit amet. Diam quis enim lobortis scelerisque fermentum
-						dui faucibus in ornare.
+						My journey into visual storytelling began with a simple gift — a film camera from my grandfather when I was 14. 
+						What started as a hobby quickly became a lifelong passion for capturing moments that tell stories.
 					</p>
 					<p>
-						Arcu dui vivamus arcu felis bibendum ut tristique et egestas. Eget gravida cum sociis
-						natoque penatibus. Cras fermentum odio eu feugiat pretium nibh. Proin nibh nisl
-						condimentum id venenatis. Porta nibh venenatis cras sed felis eget velit. Id diam vel
-						quam elementum pulvinar etiam non.
+						After studying Visual Communication Design at Hacettepe University, I worked as a photojournalist for a national 
+						newspaper for three years before founding my own production studio in 2018. Since then, I've had the privilege 
+						of working with couples on their wedding days, brands telling their stories, and artists bringing their visions to life.
 					</p>
 					<p>
-						Ultrices tincidunt arcu non sodales neque sodales ut. Sed enim ut sem viverra aliquet
-						eget sit amet. Lacus luctus accumsan tortor posuere ac ut consequat semper viverra.
-						Viverra accumsan in nisl nisi scelerisque eu ultrices. In massa tempor nec feugiat nisl
-						pretium fusce.
+						My documentary work has been featured in film festivals across Turkey and internationally. I believe that every 
+						frame should serve the story, and that the best images come from genuine connection with subjects.
 					</p>
 				</div>
 			</section>
 			<section>
-				<h2 class="section-title">Education</h2>
+				<h2 class="section-title">Education &amp; Training</h2>
 				<div class="content">
-					<p>Corporis voluptates tenetur laudantium.</p>
+					<ul style="list-style: disc; padding-left: 1.5rem; line-height: 2;">
+						<li>Bachelor of Visual Communication Design — Hacettepe University, Ankara (2014-2018)</li>
+						<li>Advanced Cinematography Workshop — Istanbul Film Institute (2019)</li>
+						<li>DaVinci Resolve Color Grading Certification — Blackmagic Design (2021)</li>
+						<li>Masterclass in Documentary Filmmaking — Sundance Collab (2022)</li>
+					</ul>
 				</div>
 			</section>
 			<section>
-				<h2 class="section-title">Skills</h2>
+				<h2 class="section-title">Equipment</h2>
 				<div class="content">
-					<p>officia unde omnis</p>
+					<p><strong>Cameras:</strong> Sony A7IV, Sony FX3, Sony FX6, Sony A7S III</p>
+					<p><strong>Lenses:</strong> Sony GM 24-70mm f/2.8, Sony GM 70-200mm f/2.8, Sony GM 16-35mm f/2.8, Sony 85mm f/1.4 GM, Vintage lens collection</p>
+					<p><strong>Audio:</strong> Zoom F6, DPA 4060 lavaliers, Sennheiser MKH 416 shotgun</p>
+					<p><strong>Lighting:</strong> Aputure Light Storm LS 600d Pro, Litepanels Gemini 1x1, Godox VL150</p>
+					<p><strong>Post-Production:</strong> DaVinci Resolve Studio, Adobe Premiere Pro, After Effects, Capture One</p>
 				</div>
 			</section>
 		</main>
@@ -100,6 +103,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 	.content :global(a:hover),
 	.content :global(a:focus) {
 		text-decoration-color: currentColor;
+	}
+
+	.content ul {
+		margin: 0;
 	}
 
 	@media (min-width: 50em) {
