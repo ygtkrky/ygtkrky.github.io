@@ -1,25 +1,23 @@
 ---
-title: Wedding Photography & Cinematic Film
+title: Portrait & Lifestyle Photography
 publishDate: 2024-06-15 00:00:00
 img: /assets/stock-2.jpg
-img_alt: Beautiful wedding ceremony captured with cinematic lighting and composition
+img_alt: Professional portrait session with natural lighting and composition
 description: |
-  Full-day wedding coverage including preparation, ceremony, and reception.
-  Delivered 800+ edited photos and a 15-minute cinematic highlight film.
+  Professional portrait and lifestyle photography session.
+  Delivered 100+ edited high-resolution images.
 tags:
   - Photography
   - Videography
-  - Wedding
+  - Portrait
 ---
 
-Professional wedding photography and videography service capturing the most important day of a couple's life. From intimate preparation moments to the grand celebration, every detail was documented with artistic vision and technical precision.
+Professional portrait photography session capturing authentic moments and personality. Natural light photography with artistic direction.
 
 The package included:
-- 10 hours of coverage
-- 800+ professionally edited high-resolution images
-- 15-minute cinematic highlight film (4K)
-- 60-second social media teaser
-- Online gallery for easy sharing with guests
-- USB drive with all deliverables
+- 3 hours of coverage
+- 100+ professionally edited high-resolution images
+- Online gallery for easy sharing
+- Digital download with all deliverables
 
-Shot on Sony A7IV with GM lenses for photography, and Sony FX3 for cinema-quality video. Color graded in DaVinci Resolve for that timeless film look.
+Shot on Sony A7IV with GM lenses. Color graded in Capture One for natural skin tones.
