@@ -27,19 +27,19 @@ const projects = (await getCollection('work'))
 		<div class="wrapper stack gap-8 lg:gap-20">
 			<header class="hero">
 				<Hero
-					title="Hello, I'm Yiğit Karakaya"
-					tagline="Professional photographer, videographer and filmmaker based in Ankara, Turkey. Capturing moments through lens and telling stories through visuals."
+					title="Merhaba, ben Yiğit Karakaya"
+					tagline="Görsel hikaye anlatıcısı | Fotoğrafçı, Videograf, Film Yapımcısı | Ankara, Türkiye"
 					align="start"
 				>
 					<div class="roles">
 						<Pill>
-							<Icon icon="camera" size="1.33em" /> Photographer
+							<Icon icon="camera" size="1.33em" /> Fotoğrafçı
 						</Pill>
 						<Pill>
-							<Icon icon="video" size="1.33em" /> Videographer
+							<Icon icon="video" size="1.33em" /> Videograf
 						</Pill>
 						<Pill>
-							<Icon icon="film" size="1.33em" /> Filmmaker
+							<Icon icon="film" size="1.33em" /> Film Yapımcısı
 						</Pill>
 					</div>
 				</Hero>
@@ -58,8 +58,8 @@ const projects = (await getCollection('work'))
 		<main class="wrapper stack gap-20 lg:gap-48">
 			<section class="section with-background with-cta">
 				<header class="section-header stack gap-2 lg:gap-4">
-					<h3>Selected Work</h3>
-					<p>Take a look below at some of my featured photography and videography projects from the past few years.</p>
+					<h3>Seçilmiş Projeler</h3>
+					<p>Son yıllarda gerçekleştirdiğim fotoğrafçılık ve videografi projelerinden bazılarını inceleyin.</p>
 				</header>
 
 				<div class="gallery">
@@ -74,7 +74,7 @@ const projects = (await getCollection('work'))
 
 				<div class="cta">
 					<CallToAction href="/work/">
-						View All Projects
+						Tüm Projeleri Gör
 						<Icon icon="arrow-right" size="1.2em" />
 					</CallToAction>
 				</div>
@@ -82,15 +82,15 @@ const projects = (await getCollection('work'))
 
 			<section class="section with-background bg-variant">
 				<header class="section-header stack gap-2 lg:gap-4">
-					<h3>Services</h3>
+					<h3>Hizmetler</h3>
 					<p>
-						I offer professional photography, videography, and video editing services for various occasions and commercial needs.
+						Profesyonel fotoğrafçılık, videografi, canlı yayın prodüksiyonu ve post-prodüksiyon hizmetleri sunuyorum.
 					</p>
 				</header>
 
 				<div class="gallery">
 					<Grid variant="small">
-						{['Portrait Photography', 'Event Videography', 'Commercial Films', 'Video Editing', 'Documentary'].map((service) => (
+						{['Turizm & Yaşam Fotoğrafçılığı', 'Canlı Yayın & Etkinlik Videografisi', 'Kurumsal & Reklam Filmleri', 'Video Kurgu & Renklendirme', 'Belgesel & Hikaye Anlatımı'].map((service) => (
 							<li class="mention-card">
 								<p>{service}</p>
 							</li>

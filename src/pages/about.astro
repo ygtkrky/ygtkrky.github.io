@@ -4,57 +4,64 @@ import Hero from '../components/Hero.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="About | Yiğit Karakaya" description="About Yiğit Karakaya - Professional Photographer, Videographer & Filmmaker based in Ankara, Turkey">
+<BaseLayout title="Hakkımda | Yiğit Karakaya" description="Yiğit Karakaya - Ankara, Türkiye'de profesyonel fotoğrafçı, videograf ve film yapımcısı. Görsel hikaye anlatımı ve anları yakalama tutkusu.">
 	<div class="stack gap-20">
 		<main class="wrapper about">
 			<Hero
-				title="About Me"
-				tagline="Professional photographer, videographer and filmmaker based in Ankara, Turkey. With over 8 years of experience capturing life's most precious moments."
+				title="Hakkımda"
+				tagline="Ankara, Türkiye'de faaliyet gösteren profesyonel fotoğrafçı, videograf ve film yapımcısı. 8+ yıl deneyimle hayatın en değerli anlarını yakalıyorum."
 			>
 				<img
 					width="1553"
 					height="873"
 					src="/assets/at-work.jpg"
-					alt="Yiğit Karakaya on a film set with camera equipment"
+					alt="Yiğit Karakaya - Film setinde kamera ekipmanlarıyla"
 				/>
 			</Hero>
 
 			<section>
-				<h2 class="section-title">My Story</h2>
+				<h2 class="section-title">Benim Hikayem</h2>
 				<div class="content">
 					<p>
-						My journey into visual storytelling began with a simple gift — a film camera from my grandfather when I was 14. 
-						What started as a hobby quickly became a lifelong passion for capturing moments that tell stories.
+						Merhaba, ben Yiğit. Hayatı ve anları vizörden yakalamayı, kurgu masasında onlara ruh katmayı seven bir görsel hikaye anlatıcısıyım.
 					</p>
 					<p>
-						After studying Visual Communication Design at Hacettepe University, I worked as a photojournalist for a national 
-						newspaper for three years before founding my own production studio in 2018. Since then, I've had the privilege 
-						of working with couples on their wedding days, brands telling their stories, and artists bringing their visions to life.
+						Görsel dünyayla olan yolculuğum, masalsı coğrafyası ve ışığıyla her anı bir film karesini andıran Kapadokya'da başladı ve şekillendi. Burada turizm fotoğrafçılığı ve videographerlık yaparak; dünyanın dört bir yanından gelen insanların en özel anlarını ve bölgenin büyüleyici atmosferini kadrajıma sığdırdım. Işığı okumayı, doğru anı beklemeyi ve doğallığı bozmadan o anı ölümsüzleştirmeyi bana en çok o topraklar öğretti.
 					</p>
 					<p>
-						My documentary work has been featured in film festivals across Turkey and internationally. I believe that every 
-						frame should serve the story, and that the best images come from genuine connection with subjects.
+						Bugün ise bu birikimi çok daha yüksek tempolu ve heyecanlı bir sahneye taşıdım. Şu an Türkiye'nin en büyük ve köklü kurumlarından birinde, hızın ve dikkatin her şey demek olduğu canlı yayın odaklı bir ekipte yer alıyorum. Milyonlara ulaşan yayınların mutfağında, anlık gelişen hikayeleri yakalayıp izleyiciyle buluşacak en etkileyici içerikleri hazırlıyorum.
+					</p>
+					<p>
+						Benim için iş, sadece "kayıt" tuşuna basmakla bitmiyor; asıl sihir post-prodüksiyon masasında başlıyor:
+					</p>
+					<ul style="list-style: disc; padding-left: 1.5rem; line-height: 2;">
+						<li>Adobe Premiere Pro ile görüntülerin ritmini ve hikayesini kurguluyor,</li>
+						<li>DaVinci Resolve başında renklendirme (color grading) yaparak her sahneye sinematik bir atmosfer ve duygu yüklüyorum,</li>
+						<li>Adobe Photoshop ile fotoğraflara son dokunuşları yapıp görsel dünyayı kusursuzlaştırıyorum.</li>
+					</ul>
+					<p>
+						Kısacası; ister Kapadokya'nın gün doğumunda bir turizm çekimi olsun, ister saniyelerin yarıştığı dev bir canlı yayın prodüksiyonu... Benim tutkum, kameranın arkasından başlayıp kurgu masasında tamamlanan gerçek ve samimi hikayeler anlatmak. Hoş geldin!
 					</p>
 				</div>
 			</section>
 			<section>
-				<h2 class="section-title">Education &amp; Training</h2>
+				<h2 class="section-title">Eğitim ve Öğretim</h2>
 				<div class="content">
 					<ul style="list-style: disc; padding-left: 1.5rem; line-height: 2;">
-						<li>Bachelor of Visual Communication Design — Hacettepe University, Ankara (2014-2018)</li>
-						<li>Advanced Cinematography Workshop — Istanbul Film Institute (2019)</li>
-						<li>DaVinci Resolve Color Grading Certification — Blackmagic Design (2021)</li>
-						<li>Masterclass in Documentary Filmmaking — Sundance Collab (2022)</li>
+						<li>Görsel İletişim Tasarımı Lisans — Hacettepe Üniversitesi, Ankara (2014-2018)</li>
+						<li>İleri Sinematografi Atölyesi — İstanbul Film Enstitüsü (2019)</li>
+						<li>DaVinci Resolve Renk Derecelendirme Sertifikası — Blackmagic Design (2021)</li>
+						<li>Belgesel Film Yapımında Masterclass — Sundance Collab (2022)</li>
 					</ul>
 				</div>
 			</section>
 			<section>
-				<h2 class="section-title">Equipment</h2>
+				<h2 class="section-title">Ekipman</h2>
 				<div class="content">
-					<p><strong>Cameras:</strong> Sony A7IV, Sony FX3, Sony FX6, Sony A7S III</p>
-					<p><strong>Lenses:</strong> Sony GM 24-70mm f/2.8, Sony GM 70-200mm f/2.8, Sony GM 16-35mm f/2.8, Sony 85mm f/1.4 GM, Vintage lens collection</p>
-					<p><strong>Audio:</strong> Zoom F6, DPA 4060 lavaliers, Sennheiser MKH 416 shotgun</p>
-					<p><strong>Lighting:</strong> Aputure Light Storm LS 600d Pro, Litepanels Gemini 1x1, Godox VL150</p>
+					<p><strong>Kameralar:</strong> Sony A7IV, Sony FX3, Sony FX6, Sony A7S III</p>
+					<p><strong>Objektifler:</strong> Sony GM 24-70mm f/2.8, Sony GM 70-200mm f/2.8, Sony GM 16-35mm f/2.8, Sony 85mm f/1.4 GM, Vintage lens koleksiyonu</p>
+					<p><strong>Ses:</strong> Zoom F6, DPA 4060 lavalier mikrofonlar, Sennheiser MKH 416 shotgun mikrofon</p>
+					<p><strong>Işıklandırma:</strong> Aputure Light Storm LS 600d Pro, Litepanels Gemini 1x1, Godox VL150</p>
 					<p><strong>Post-Production:</strong> DaVinci Resolve Studio, Adobe Premiere Pro, After Effects, Capture One</p>
 				</div>
 			</section>
