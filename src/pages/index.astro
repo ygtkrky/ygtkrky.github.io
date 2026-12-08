@@ -117,11 +117,13 @@ const projects = (await getCollection('work'))
 	}
 
 	.hero img {
-		aspect-ratio: 5 / 4;
-		object-fit: cover;
-		object-position: top;
+		aspect-ratio: 24 / 31;
+		object-fit: contain;
+		object-position: center;
 		border-radius: 1.5rem;
 		box-shadow: var(--shadow-md);
+		width: 100%;
+		max-width: 320px;
 	}
 
 	@media (min-width: 50em) {
@@ -139,9 +141,10 @@ const projects = (await getCollection('work'))
 		}
 
 		.hero img {
-			aspect-ratio: 3 / 4;
-			border-radius: 4.5rem;
-			object-fit: cover;
+			aspect-ratio: 24 / 31;
+			border-radius: 2rem;
+			object-fit: contain;
+			max-width: 400px;
 		}
 	}
 
